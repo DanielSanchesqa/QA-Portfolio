@@ -8,9 +8,13 @@ ________________________________________
 # Approach
 Techniques Used
 •	Equivalence Partitioning
+
 •	Boundary Value Analysis
+
 •	Negative Testing
+
 Exploratory Testing
+
 Charter-driven testing with clear objectives and a focus on identifying unexpected behavior.
 ________________________________________
 # Test Charters (Examples)
