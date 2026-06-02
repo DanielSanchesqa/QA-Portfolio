@@ -1,6 +1,6 @@
 # Project Objective
 Demonstrate purposeful test automation focused on critical and maintainable scenarios, using Python, one of the most widely adopted programming languages in QA Automation.
-________________________________________
+
 # Technology Stack
 
 •	Playwright
