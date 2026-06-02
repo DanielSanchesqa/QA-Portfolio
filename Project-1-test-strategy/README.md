@@ -6,7 +6,7 @@ SauceDemo — https://www.saucedemo.com/
 A public application used to demonstrate QA skills, featuring clear login, cart, and checkout workflows.
 ________________________________________
 # Test Scope
-Included
+Included:
 •	Login
 •	Product listing
 •	Shopping cart
