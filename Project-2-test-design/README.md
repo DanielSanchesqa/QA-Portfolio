@@ -7,6 +7,7 @@ Selected because it is a critical entry point to the application.
 ________________________________________
 # Approach
 Techniques Used
+
 •	Equivalence Partitioning
 
 •	Boundary Value Analysis
@@ -27,6 +28,7 @@ Test cases were created only where they add value, avoiding unnecessary redundan
 ________________________________________
 # Bug Reporting
 Bugs were reported with:
+
 •	Clear descriptions
 
 •	Reproducible steps
