@@ -7,6 +7,7 @@ A public application used to demonstrate QA skills, featuring clear login, cart,
 
 # Test Scope
 Included:
+
 •	Login
 
 •	Product listing
