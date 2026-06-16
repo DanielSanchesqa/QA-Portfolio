@@ -17,6 +17,7 @@ Included:
 •	Checkout
 
 Excluded (at this stage)
+
 •	Advanced performance testing
 
 •	Deep security testing
