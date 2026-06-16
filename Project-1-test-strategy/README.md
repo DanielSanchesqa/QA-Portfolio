@@ -35,11 +35,15 @@ Not all features receive the same level of testing effort.
 
 # Risk Analysis (Summary)
 
-Feature	Impact	Probability	Priority
-Login	High	High	High
-Checkout	High	Medium	High
-Shopping Cart	Medium	Medium	Medium
-UI Aesthetics	Low	Low	Low
+•	Feature	Impact	Probability	Priority
+
+•	Login	High	High	High
+
+•	Checkout	High	Medium	High
+
+•	Shopping Cart	Medium	Medium	Medium
+
+•	UI Aesthetics	Low	Low	Low
 
 # Key Decisions
 
