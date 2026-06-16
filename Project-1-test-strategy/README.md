@@ -34,6 +34,7 @@ Justification: The greatest current risk lies within the critical user-facing wo
 Not all features receive the same level of testing effort.
 
 # Risk Analysis (Summary)
+
 Feature	Impact	Probability	Priority
 Login	High	High	High
 Checkout	High	Medium	High
@@ -41,7 +42,9 @@ Shopping Cart	Medium	Medium	Medium
 UI Aesthetics	Low	Low	Low
 
 # Key Decisions
+
 •	Some tests were deliberately postponed to avoid low return on investment.
+
 •	Effort was focused on areas with the highest business impact.
 
 # What This Project Demonstrates
