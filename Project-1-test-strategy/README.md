@@ -8,12 +8,18 @@ A public application used to demonstrate QA skills, featuring clear login, cart,
 # Test Scope
 Included:
 •	Login
+
 •	Product listing
+
 •	Shopping cart
+
 •	Checkout
+
 Excluded (at this stage)
 •	Advanced performance testing
+
 •	Deep security testing
+
 Justification: The greatest current risk lies within the critical user-facing workflows.
 
 # Testing Approach
