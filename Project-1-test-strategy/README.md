@@ -24,9 +24,13 @@ Excluded (at this stage)
 Justification: The greatest current risk lies within the critical user-facing workflows.
 
 # Testing Approach
+
 •	Risk-based testing
+
 •	Impact-driven prioritization
+
 •	Focus on user behavior
+
 Not all features receive the same level of testing effort.
 
 # Risk Analysis (Summary)
