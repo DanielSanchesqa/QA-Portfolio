@@ -53,7 +53,10 @@ Not all features receive the same level of testing effort.
 •	Effort was focused on areas with the highest business impact.
 
 # What This Project Demonstrates
+
 •	Senior QA mindset
+
 •	Decision-making capability
+
 •	Risk- and business-oriented thinking
 
