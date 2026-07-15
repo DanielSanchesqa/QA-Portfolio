@@ -58,5 +58,5 @@ Not all features receive the same level of testing effort.
 
 •	Decision-making capability
 
-•	Risk- and business-oriented thinking
+•	Risk-and business-oriented thinking
 
