@@ -5,7 +5,9 @@
 
 A simple risk matrix was used based on:
 •	Impact (1–5)
+
 •	Probability (1–5)
+
 Formula:
 Risk = Impact × Probability
 
@@ -22,7 +24,7 @@ Visual Elements	1	2	2
 
 ## 
 
-Identified Risks
+## Identified Risks
 R1 - Login Failure
 Description
 Users are unable to authenticate.
