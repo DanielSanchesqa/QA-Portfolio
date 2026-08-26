@@ -1,3 +1,5 @@
+# Test Strategy
+
 # Objective
 
 The objective of this document is to define the test strategy for the SauceDemo application, ensuring that quality efforts are focused on the areas with the highest risk and business impact.
