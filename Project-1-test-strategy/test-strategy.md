@@ -1,6 +1,6 @@
-## Test Strategy
+# Test Strategy
 
-# Objective
+## Objective
 
 The objective of this document is to define the test strategy for the SauceDemo application, ensuring that quality efforts are focused on the areas with the highest risk and business impact.
 The adopted approach is based on Risk-Based Testing, allowing maximum coverage of critical functionalities within the existing time and resource constraints.
