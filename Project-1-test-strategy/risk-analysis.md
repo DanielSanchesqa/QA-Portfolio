@@ -8,7 +8,9 @@ A simple risk matrix was used based on:
 •	Probability (1–5)
 Formula:
 Risk = Impact × Probability
-________________________________________
+
+## 
+
 Risk Matrix
 Functionality	Impact	Probability	Score
 Login	5	4	20
