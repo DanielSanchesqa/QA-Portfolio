@@ -4,6 +4,7 @@
 # Methodology
 
 A simple risk matrix was used based on:
+
 •	Impact (1–5)
 
 •	Probability (1–5)
@@ -13,7 +14,7 @@ Risk = Impact × Probability
 
 ## 
 
-Risk Matrix
+## Risk Matrix
 Functionality	Impact	Probability	Score
 Login	5	4	20
 Checkout	5	4	20
