@@ -26,7 +26,8 @@ TS-006 - Checkout with Empty Shopping Cart
 Objective
 Ensure that a purchase cannot be completed without products.
 ________________________________________
-Medium Priority
+## Medium Priority
+
 TS-007 - Add Product to Shopping Cart
 Objective
 Validate that the shopping cart is correctly updated.
@@ -51,7 +52,8 @@ TS-012 - Sort Products by Price - High to Low
 Objective
 Validate correct sorting by descending price.
 ________________________________________
-Low Priority
+## Low Priority
+
 TS-013 - Page Visual Verification
 Objective
 Validate the absence of obvious visual issues.
