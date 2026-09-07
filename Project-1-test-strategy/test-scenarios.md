@@ -68,10 +68,10 @@ Validate basic usability on smaller screens.
 
 Risk	Scenarios
 
-Login Failure	TS-001, TS-002, TS-003
+Login Failure:	TS-001, TS-002, TS-003
 
-Checkout Failure	TS-004, TS-005, TS-006
+Checkout Failure:	TS-004, TS-005, TS-006
 
-Shopping Cart Errors	TS-007, TS-008, TS-009
+Shopping Cart Errors:	TS-007, TS-008, TS-009
 
-Product Issues	TS-010, TS-011, TS-012
+Product Issues:	TS-010, TS-011, TS-012
