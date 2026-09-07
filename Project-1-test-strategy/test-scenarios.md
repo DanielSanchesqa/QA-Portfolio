@@ -2,6 +2,7 @@
 # Test Scenarios
 
 ## High Priority
+________________________________________
 TS-001 - Login with Valid Credentials
 Objective
 Validate that the user can successfully authenticate.
@@ -27,6 +28,7 @@ Objective
 Ensure that a purchase cannot be completed without products.
 ________________________________________
 ## Medium Priority
+________________________________________
 
 TS-007 - Add Product to Shopping Cart
 Objective
@@ -53,6 +55,7 @@ Objective
 Validate correct sorting by descending price.
 ________________________________________
 ## Low Priority
+________________________________________
 
 TS-013 - Page Visual Verification
 Objective
