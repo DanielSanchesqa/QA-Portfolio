@@ -5,7 +5,7 @@
 TS-001 - Login with Valid Credentials
 Objective
 Validate that the user can successfully authenticate.
-## 
+##
 TS-002 - Login with Invalid Password
 Objective
 Validate that an appropriate error message is displayed.
