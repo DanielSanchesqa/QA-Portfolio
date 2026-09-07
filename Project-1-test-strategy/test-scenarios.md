@@ -1,7 +1,7 @@
 
 # Test Scenarios
 
-## High Priority
+High Priority
 ________________________________________
 TS-001 - Login with Valid Credentials
 Objective
