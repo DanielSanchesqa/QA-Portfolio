@@ -1,7 +1,7 @@
 
 # Test Scenarios
 
-# High Priority
+## High Priority
 TS-001 - Login with Valid Credentials
 Objective
 Validate that the user can successfully authenticate.
