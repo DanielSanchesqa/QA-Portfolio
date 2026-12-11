@@ -36,8 +36,10 @@ Bugs were reported with:
 •	Assessment of user and business impact
 
 # What This Project Demonstrates
+
 •	Analytical thinking
 
 •	Strong communication skills
+
 •	Ability to structure and execute exploratory testing
 
