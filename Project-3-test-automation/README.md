@@ -59,5 +59,6 @@ Justification: To reduce maintenance costs and avoid low-value automation.
 •	Thoughtful test automation
 
 •	Ability to design scalable test frameworks
+
 •	Long-term quality-focused thinking
 
